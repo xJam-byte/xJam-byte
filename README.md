@@ -18,9 +18,9 @@ Building reliable web and mobile products, from backend APIs to on-site deployme
 
 ## About
 
-I’m a full-stack developer with **1.5 years of commercial experience** building and shipping web and mobile products. I work across **NestJS and PostgreSQL backends, Next.js dashboards, and React Native apps for iOS and Android**.
+I’m a full-stack developer with **1.5 years of commercial experience** building and shipping web and mobile products. I work across **NestJS and PostgreSQL backends, Next.js dashboards, and React Native apps**.
 
-As one of two engineers on **AI Camera**, I owned the backend, web admin, mobile app, and on-site deployment of an AI safety-monitoring platform at a school. I’m also a third-year Software Engineering student at **Astana IT University**, graduating in 2027.
+As one of two engineers on **AI Camera**, I owned the backend, web admin, mobile app, and on-site deployment of an AI safety-monitoring platform at a school. I’m also a third-year Software Engineering student at Astana IT University.
 
 Currently working on my diploma project: a centralized **e-prescription platform** built with Go, Next.js, React Native, PostgreSQL, and Docker.
 
@@ -62,8 +62,8 @@ Currently working on my diploma project: a centralized **e-prescription platform
 
 | Project | Overview | Stack / links |
 | --- | --- | --- |
-| **AI Camera** | Production school safety platform that detects bullying and SOS events in audio/video and alerts staff with an 8-second clip. School data is private. | NestJS, PostgreSQL, Prisma, Docker, Next.js, React Native, Firebase · [Admin repository](https://github.com/xJam-byte/ai_cam_admin_panel) |
-| **Chef** | Food marketplace for home-cooked meals, with dish discovery, a vertical food-video feed, cart, and chef loyalty features. Core functionality is complete; payments are mocked and the product is not launched. | React Native, TypeScript, NestJS, PostgreSQL, Prisma, Docker · [Mobile repository](https://github.com/xJam-byte/chef_mobile) |
+| **AI Camera** | Production school safety platform that detects bullying and SOS events in audio/video and alerts staff with an 8-second clip. School data is private. | NestJS, PostgreSQL, Prisma, Docker |
+| **Chef** | Food marketplace for home-cooked meals, with dish discovery, a vertical food-video feed, cart, and chef loyalty features. Core functionality is complete; payments are mocked and the product is not publicly deployed. | NestJS, Next.js, React Native, PostgreSQL, Docker |
 | **LMS Deadline Bot** | Telegram bot for university Moodle courses, assignments, and deadlines, with daily reminders. | Moodle LMS, Ubuntu VPS |
 | **E-prescription platform** | Diploma project to build a centralized electronic prescription platform. In progress. | Go, Next.js, React Native, PostgreSQL, Docker |
 
@@ -80,12 +80,25 @@ These cards update automatically from my GitHub activity. Contributions and stre
 
 <div align="center">
 
-<a href="https://github.com/xJam-byte"><img height="170" src="https://github-readme-stats.vercel.app/api?username=xJam-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Abylai's GitHub stats" /></a>
-<a href="https://github.com/xJam-byte"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xJam-byte&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" /></a>
+<a href="https://github.com/xJam-byte">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=xJam-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&cache_seconds=21600" alt="Abylai's GitHub stats" />
+</a>
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=xJam-byte&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></a>
+<a href="https://github.com/xJam-byte?tab=repositories">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xJam-byte&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=21600" alt="Abylai's most used languages" />
+</a>
 
-<a href="https://github.com/xJam-byte"><img src="https://github-readme-activity-graph.vercel.app/graph?username=xJam-byte&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" /></a>
+<br/>
+
+<a href="https://github.com/xJam-byte">
+  <img src="https://streak-stats.demolab.com?user=xJam-byte&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="GitHub contribution streak" />
+</a>
+
+<br/>
+
+<a href="https://github.com/xJam-byte">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xJam-byte&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</a>
 
 </div>
 
