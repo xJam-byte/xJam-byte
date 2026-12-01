@@ -40,7 +40,7 @@ Currently working on my diploma project: a centralized **e-prescription platform
 ## Experience
 
 ### Full-Stack Developer · Smart Bus PV · Remote
-**Feb 2026 – Present**
+**Feb 2026 – Oct 2026**
 
 - Build NestJS and PostgreSQL REST APIs, including multi-step order flows and background jobs with BullMQ and RabbitMQ.
 - Develop Next.js dashboards and React Native features for iOS and Android.
