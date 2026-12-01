@@ -76,16 +76,15 @@ Currently working on my diploma project: a centralized **e-prescription platform
 
 ## GitHub at a glance
 
-These cards update automatically from my GitHub activity. Contributions and streaks can vary with GitHub's profile and contribution settings.
+These cards update automatically every 12 hours via GitHub Actions.
 
 <div align="center">
 
 <a href="https://github.com/xJam-byte">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=xJam-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&cache_seconds=21600" alt="Abylai's GitHub stats" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Abylai's GitHub stats" />
 </a>
-
 <a href="https://github.com/xJam-byte?tab=repositories">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xJam-byte&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=21600" alt="Abylai's most used languages" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Abylai's most used languages" />
 </a>
 
 <br/>
@@ -97,11 +96,10 @@ These cards update automatically from my GitHub activity. Contributions and stre
 <br/>
 
 <a href="https://github.com/xJam-byte">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xJam-byte&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub contribution activity graph" />
 </a>
 
 </div>
-
 ---
 
 <div align="center">
