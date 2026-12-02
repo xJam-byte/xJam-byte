@@ -60,12 +60,13 @@ Currently working on my diploma project: a centralized **e-prescription platform
 
 ## Featured projects
 
-| Project | Overview | Stack / links |
-| --- | --- | --- |
-| **AI Camera** | Production school safety platform that detects bullying and SOS events in audio/video and alerts staff with an 8-second clip. School data is private. | NestJS, PostgreSQL, Prisma, Docker |
-| **Chef** | Food marketplace for home-cooked meals, with dish discovery, a vertical food-video feed, cart, and chef loyalty features. Core functionality is complete; payments are mocked and the product is not publicly deployed. | NestJS, Next.js, React Native, PostgreSQL, Docker |
-| **LMS Deadline Bot** | Telegram bot for university Moodle courses, assignments, and deadlines, with daily reminders. | Moodle LMS, Ubuntu VPS |
-| **E-prescription platform** | Diploma project to build a centralized electronic prescription platform. In progress. | Go, Next.js, React Native, PostgreSQL, Docker |
+| Project | Description | Stack | Repository |
+| --- | --- | --- | --- |
+| **AI Camera** | Production school safety platform that detects bullying and SOS events in audio/video and alerts staff with an 8-second clip. School data is private. | NestJS, PostgreSQL, Prisma, Docker | Private |
+| **Chef** | Food marketplace for home-cooked meals, with dish discovery, a vertical food-video feed, cart, and chef loyalty features. Core functionality is complete; payments are mocked and the product is not publicly deployed. | NestJS, Next.js, React Native, PostgreSQL, Docker | [Repository](https://github.com/xJam-byte/chef_mobile) |
+| **TripDrip** | Travel PWA for tourists in Kazakhstan, connecting them with verified locals and businesses. Includes offline SOS and phrasebook features, local-help requests, routes, and rewards. | Go, PostgreSQL, React 19, TypeScript, Vite, Tailwind CSS, PWA | [Repository](https://github.com/xJam-byte/TripDrip) |
+| **Development of a Centralized Electronic Medical Prescription Platform** | Diploma project for issuing, verifying, and dispensing EDS-signed electronic prescriptions in Kazakhstan. | Go, PostgreSQL, Next.js, TypeScript, React Native, Expo, Docker | [Repository](https://github.com/xJam-byte/Development-of-centralized-electronic-medical-prescription-platform) |
+| **CashGuard** | Analyzes checkout-camera videos to flag possible cash-discipline violations, with timestamps, evidence frames, and regulatory references. | Python, FastAPI, Qwen2.5-VL, vLLM, OpenCV, Next.js, Docker | [Repository](https://github.com/xJam-byte/CashGuard) |
 
 ## Education & activities
 
